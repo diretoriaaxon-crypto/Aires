@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <link rel="manifest" href="manifest.json">
+
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+  }
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AIR BATTLE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="tela-inicio">
+        <h1 class="titulo-jogo">AIR BATTLE</h1>
+        <div class="painel-selecao">
+            <p>ESCOLHA SEU ESQUADRÃO</p>
+            <div class="botoes-container">
+                <button id="btn-azul" class="btn-escolha azul">AZUL</button>
+                <button id="btn-vermelho" class="btn-escolha vermelho">VERMELHO</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="tela-gameover" style="display:none">
+        <h1 class="titulo-explosao">MEU OVO!</h1>
+        <p>VOCÊ EXPLODIU!</p>
+        <button id="btn-reiniciar">JOGAR NOVAMENTE</button>
+    </div>
+
+    <div id="ui">
+        <div class="status-bar">VIDA: <span id="hp">10</span></div>
+        <div class="status-bar">ABATES: <span id="abates">0</span></div>
+    </div>
+
+    <div id="controles">
+        <button id="btn-esq" class="btn-dir">◀</button>
+        <button id="btn-fogo">FOGO</button>
+        <button id="btn-dir" class="btn-dir">▶</button>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

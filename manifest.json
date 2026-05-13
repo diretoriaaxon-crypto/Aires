@@ -1,0 +1,16 @@
+{
+  "name": "Air Battle Meu Ovo",
+  "short_name": "AirBattle",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#000510",
+  "theme_color": "#ff0000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icone.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
